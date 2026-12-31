@@ -10,10 +10,9 @@ map.createPane('paneRoutes').style.zIndex = 500;
 map.createPane('paneQuartiers').style.zIndex = 600; 
 map.createPane('paneCommune').style.zIndex = 650;
 
-L.tileLayer('https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-  subdomains: 'abcd',
-  maxZoom: 20
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  maxZoom: 19
 }).addTo(map);
 
 var coucheCommune, coucheQuartiers, coucheIlots, coucheRoutes, coucheBati, coucheCadastre; // Initialisation des variables
