@@ -12,7 +12,8 @@ map.createPane('paneCommune').style.zIndex = 650;
 
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-  maxZoom: 19
+  maxZoom: 19,
+  referrerPolicy: 'strict-origin-when-cross-origin'
 }).addTo(map);
 
 var coucheCommune, coucheQuartiers, coucheIlots, coucheRoutes, coucheBati, coucheCadastre; // Initialisation des variables
